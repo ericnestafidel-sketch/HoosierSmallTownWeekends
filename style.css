@@ -163,3 +163,5 @@ section.block > .sub { color: var(--muted); max-width: 64ch; margin-bottom: 14px
 
 footer.site { border-top: 1px solid var(--line); padding: 22px 0 34px; color: var(--muted); font-size: .85rem; margin-top: 10px; }
 footer.site .wrap { display: flex; gap: 14px; flex-wrap: wrap; justify-content: space-between; }
+
+.townphoto { display: block; width: 100%; height: auto; border-radius: 14px; box-shadow: var(--shadow); margin: 18px 0 4px; }

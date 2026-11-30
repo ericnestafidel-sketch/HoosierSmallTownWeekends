@@ -17,7 +17,14 @@ Nashville (Brown County), Madison, New Harmony, Shipshewana, French Lick, Corydo
 - Light theme only.
 - Every listing verified against its own source before it goes public. Prices are typical ranges, not guarantees.
 - Same affiliate logins as the baseball directory (Booking.com + Priceline via CJ, Amazon tag `hoosierdiamon-20`). Expedia was declined Nov 29, 2026 — do not reapply for ~1–2 months. Vrbo on hold (Expedia Group). Viator + GetYourGuide direct applications still to do.
-- Facebook: same profile/page as the baseball directory for now. Monitor relevant Indiana travel/small-town groups — answer first, link only where it helps, one reply per group per week, no spam.
+- Facebook: same profile/page as the baseball directory for now. Monitor relevant Indiana travel/small-town groups — answer first, link only where it helps, no spam. Group rule (Eric, Nov 30, 2026): original posts max 1 per group per 15 days; replies to people's questions any time warranted, no cadence limit.
+
+## Indexing routine (Eric, Nov 30, 2026 — priority from day one)
+
+- The day the site goes live: set up Google Search Console, submit the sitemap, and request indexing — homepage first, then the top town pages, paced.
+- Lesson from the baseball directory: Google discovered all 46 pages from the sitemap but indexed only 1 at first, and the daily indexing-request quota ran out after about one page. Pace requests, start with the most important pages, expect indexing to take weeks.
+- Keep the sitemap updated as new pages go live. Re-check indexing weekly (cron, set after launch).
+- Getting indexed early is the priority — search traffic is what converts.
 
 ## Files
 

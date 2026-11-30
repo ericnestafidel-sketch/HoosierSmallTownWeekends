@@ -57,6 +57,7 @@ Nav tabs: Home, Spotlights, Northern Indiana, Central Indiana, Southern Indiana,
 
 - `index.html` — home, hero, search, town tiles
 - `<town>.html` — one weekend guide per town
+- `trails.html` — Indiana hiking trails hub (Portland Arch featured + 5 more trails + Vrbo stays)
 - `style.css` — shared stylesheet
 - `privacy.html`, `disclosure.html`
 - `sitemap.xml`, `robots.txt`
@@ -72,6 +73,7 @@ All photos on town guides must be REAL photos of the actual towns — no AI-gene
 - Corydon (5): Charles Edward (public domain) — downtown from Pilot Knob; Cool10191 (public domain) — Kintner House Inn; Bedford (public domain) — Squire Boone Caverns mill; W.marsh (CC BY-SA 3.0) — Old Capitol; FTSKfan (public domain) — Harrison County Courthouse
 - Wabash (6): Diego Delso (CC BY-SA 3.0) — Wabash County Courthouse; David Wilson (CC BY 2.0) — Charley Creek Inn lobby; Nyttend (public domain) — Honeywell Center; Diego Delso (CC BY-SA 3.0) — Eagles Theatre; David Wilson (CC BY 2.0) — Market Street Square; Diego Delso (CC BY-SA 3.0) — City Hall
 - Angola (5): Chris Light (CC BY-SA 4.0) — Pokagon toboggan run; Chris Light (CC BY-SA 4.0) — Potawatomi Inn in winter; Wikimedia Commons (public domain) — downtown Angola; MrHarman (CC BY-SA 4.0) — Steuben County Courthouse; MrHarman (CC BY-SA 3.0) — Pokagon beach house
+- Trails (7): Chris Light (CC BY-SA 4.0) — Portland Arch + arch trail; MrBook (CC BY-SA 3.0) — Pine Hills, Shades; Daniel Schwen (CC BY-SA 4.0) — Turkey Run; Chris Light (CC BY-SA 3.0) — Clifty Falls; Nyttend (public domain) — Limberlost cabin (the historic site, not the swamp — no good Commons photo of the swamp itself exists)
 - Home hero: Sarah Stierch (CC BY 4.0) — Nashville Main Street in fall
 
 ## Facebook

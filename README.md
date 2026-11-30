@@ -29,7 +29,7 @@ Nav tabs: Home, Spotlights, Northern Indiana, Central Indiana, Southern Indiana,
 - Northern Indiana: Angola, Shipshewana (more coming: Winona Lake, Peru)
 - Central Indiana: Wabash
 - Southern Indiana: Nashville, Madison, New Harmony, French Lick, Corydon (more coming: Metamora, Santa Claus)
-- Western Indiana: none yet — Crawfordsville is the Jan 9 spotlight (more coming: Terre Haute, Lafayette, Greencastle)
+- Western Indiana: none yet — Crawfordsville is the Jan 9 spotlight (more coming: Greencastle)
 - Eastern Indiana: none yet (more coming: Richmond, Muncie)
 
 ## Seasonal theme (Eric, Nov 30, 2026)

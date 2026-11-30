@@ -12,14 +12,20 @@ Nashville (Brown County), Madison, New Harmony, Shipshewana, French Lick, Corydo
 
 ## Spotlights (Eric, Nov 30, 2026 — one every 10 days)
 
-- #1 Wabash — Nov 30, 2026 (first spotlight, in progress)
-- #2 Nashville — Dec 10, 2026
-- #3 Madison — Dec 20, 2026
-- #4 Crawfordsville — Dec 30, 2026
+- #1 Wabash — Nov 30, 2026 (first spotlight, live)
+- #2 Angola — Dec 10, 2026 (spotlight hook: Pokagon State Park toboggan run; guide in progress)
+- #3 Nashville — Dec 20, 2026
+- #4 Madison — Dec 30, 2026
+- #5 Crawfordsville — Jan 9, 2027
 - After that, agent picks the next town.
 - Each spotlight features one town on the home page, with an archive at `spotlights.html` so visitors can go back to previous spotlights.
 - Every spotlight page has top restaurants, activities, and places to stay, with affiliate links on stays.
 - Cadence cron: `hstw-spotlight-every-10-days` (every 240h from Dec 10, 9:00 AM).
+
+## Seasonal theme (Eric, Nov 30, 2026)
+
+- Fall feel now: warm rust/gold `.season` banner on the home page (peak color, harvest weekends, pumpkin patches). Added Nov 30, 2026.
+- Winter refresh Dec 15, 2026 (cron `hstw-winter-theme-dec15`): swap the banner to winter copy + cool tones, optionally a snowy hero image. Light theme overall — only the seasonal banner changes.
 
 ## Rules
 

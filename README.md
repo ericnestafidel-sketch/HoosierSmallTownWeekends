@@ -61,3 +61,15 @@ Nav tabs: Home, Spotlights, Northern Indiana, Central Indiana, Southern Indiana,
 - `privacy.html`, `disclosure.html`
 - `sitemap.xml`, `robots.txt`
 - `hero-main-street.webp` — home hero image
+
+## Photos (Eric, Nov 30, 2026 — real photos only)
+All photos on town guides must be REAL photos of the actual towns — no AI-generated images, ever. Town photos are Wikimedia Commons images, each with a credit line under the photo.
+- Nashville: Serge Melki (CC BY 2.0) — corner of Main Street
+- Madison: Warren LeMay (CC0) — Main Street
+- New Harmony: Timothy K Hamilton (CC BY 3.0) — downtown storefronts
+- Shipshewana: Tysto (public domain) — Amish buggy downtown
+- French Lick: Quentin Melson (CC BY-SA 4.0) — French Lick Springs Hotel
+- Corydon: Charles Edward (public domain) — downtown from Pilot Knob
+- Wabash: Diego Delso (CC BY-SA 3.0) — Wabash County Courthouse
+- Angola: Chris Light (CC BY-SA 4.0) — Pokagon toboggan run
+- Home hero: Sarah Stierch (CC BY 4.0) — Nashville Main Street in fall

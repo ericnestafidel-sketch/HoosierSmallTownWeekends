@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <title>Hoosier Small-Town Weekends | Indiana Small-Town Weekend Getaways</title>
+  <meta name="description" content="Indiana small-town weekends, planned out: where to stay, what to do, and where to eat in Nashville, Madison, New Harmony, Shipshewana, French Lick, and Corydon." />
+  <link rel="canonical" href="https://hoosier-small-town-weekends.vercel.app/" />
+  <meta property="og:title" content="Hoosier Small-Town Weekends | Indiana Small-Town Weekend Getaways" />
+  <meta property="og:description" content="Indiana small-town weekends, planned out: where to stay, what to do, and where to eat in Nashville, Madison, New Harmony, Shipshewana, French Lick, and Corydon." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hoosier-small-town-weekends.vercel.app/" />
+  <meta property="og:image" content="https://hoosier-small-town-weekends.vercel.app/hero-main-street.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <div class="brandrow">
+        <svg class="brandmark" viewBox="0 0 38 38" aria-hidden="true"><circle cx="19" cy="19" r="19" fill="#e8b23a"/><path d="M10 21 L19 12 L28 21 V29 H10 Z" fill="#152a44"/><rect x="16.5" y="22" width="5" height="7" fill="#f5f1e8"/></svg>
+        <div class="brandname">Hoosier Small-Town <span>Weekends</span></div>
+        <div class="brandsub">Indiana small towns — where to stay,<br />what to do &amp; where to eat</div>
+      </div>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="topnav">☰ Menu</button>
+      <nav class="pages" id="topnav" aria-label="Site pages"><a href="index.html" aria-current="page">Home</a><a href="nashville.html">Nashville</a><a href="madison.html">Madison</a><a href="new-harmony.html">New Harmony</a><a href="shipshewana.html">Shipshewana</a><a href="french-lick.html">French Lick</a><a href="corydon.html">Corydon</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="page">
+      <div class="hero">
+        <img src="hero-main-street.webp" alt="A small-town Indiana main street at golden hour — brick storefronts with awnings, string lights, and autumn maple trees" />
+        <div class="overlay">
+          <h1>One town. One weekend. Already planned.</h1>
+          <p>Indiana's small towns are the getaway — no flights, no crowds, no spreadsheet. Pick a town and the weekend is written for you: where to stay, what to do, and where to eat.</p>
+          <div class="searchbar" role="search" style="margin:14px 0 0;">
+            <input type="search" id="homesearch" placeholder="Search the towns — try “Amish”, “casino”, “river”…" aria-label="Search the towns" style="background:#fff;" />
+            <button class="btn" id="homesearchbtn" type="button">Search</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="quicklinks" aria-label="Popular searches">
+        <span>Popular:</span>
+        <a href="nashville.html">Nashville &amp; Brown County</a>
+        <a href="shipshewana.html">Shipshewana</a>
+        <a href="french-lick.html">French Lick</a>
+        <a href="madison.html">Madison</a>
+        <a href="new-harmony.html">New Harmony</a>
+        <a href="corydon.html">Corydon</a>
+      </div>
+      <div id="searchresults"></div>
+
+      <section class="block">
+        <h2>Weekend guides</h2>
+        <p class="sub">Six towns to start, each with a full weekend: a place to stay, things worth doing, and the restaurants locals actually recommend. More towns are added as they are researched — nothing here is copied from a listicle.</p>
+        <div class="tiles" id="hometiles"></div>
+      </section>
+
+      <div class="feature" aria-label="Sister site: Hoosier Diamond Directory">
+        <div>
+          <h2>Here for a tournament instead?</h2>
+          <p>Our sister site, <strong>Hoosier Diamond Directory</strong>, covers Indiana youth baseball — tournaments, cages, gear guides, and hotels near the fields. Same idea, different weekend.</p>
+        </div>
+        <div class="cta">
+          <a class="btn light" href="https://hoosier-diamond-directory.vercel.app/" target="_blank" rel="noopener">Visit the baseball directory</a>
+        </div>
+      </div>
+
+      <section class="block">
+        <h2>How a guide is built</h2>
+        <p class="sub">Every town on this site is researched the same way: real places, checked against their own sites before anything goes public. Prices are typical ranges, not guarantees — a room rate is what it usually costs on a normal weekend, and it moves with the season.</p>
+        <div class="grid">
+          <div class="card"><h3>Stay</h3><p class="note">Inns, B&amp;Bs, hotels, and cabins — the places worth sleeping in, with the price you should expect. Booking links earn us a small commission when they are live; see the <a href="disclosure.html">disclosure</a>.</p></div>
+          <div class="card"><h3>Do</h3><p class="note">The things that make the town the town — state parks, historic streets, markets, museums, and the one attraction that justifies the drive.</p></div>
+          <div class="card"><h3>Eat</h3><p class="note">Breakfast spots, the good dinner table, and the bakery or ice cream stop. No chains unless a chain is genuinely the local pick — it usually isn't.</p></div>
+        </div>
+      </section>
+    </section>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <span>Hoosier Small-Town Weekends — Indiana small-town weekend guides: where to stay, what to do, and where to eat.</span>
+      <span>Contact: <a href="mailto:hoosierdiamonddirectory@gmail.com">hoosierdiamonddirectory@gmail.com</a> · <a href="privacy.html">Privacy Policy</a> · <a href="disclosure.html">Affiliate Disclosure</a></span>
+      <span>Stays &amp; prices are typical ranges unless a rate is shown, verified before anything goes public.</span>
+    </div>
+  </footer>
+  <script>
+    var PAGES = [
+      { id: "nashville", url: "nashville.html", label: "Nashville", title: "Nashville, Indiana Weekend Guide | Hoosier Small-Town Weekends", blurb: "Brown County's art colony in the hills — shops and galleries on the village streets, Brown County State Park at the edge of town, and the best fall color in Indiana.", keys: "nashville brown county art colony fall color state park" },
+      { id: "madison", url: "madison.html", label: "Madison", title: "Madison, Indiana Weekend Guide | Hoosier Small-Town Weekends", blurb: "A historic Ohio River downtown — 19th-century architecture, riverfront walks, and wineries on the hills above town.", keys: "madison ohio river historic downtown wineries" },
+      { id: "new-harmony", url: "new-harmony.html", label: "New Harmony", title: "New Harmony, Indiana Weekend Guide | Hoosier Small-Town Weekends", blurb: "A utopian experiment turned quiet garden town — historic buildings, the Roofless Church, and the most peaceful streets in Indiana.", keys: "new harmony utopian roofless church gardens historic" },
+      { id: "shipshewana", url: "shipshewana.html", label: "Shipshewana", title: "Shipshewana, Indiana Weekend Guide | Hoosier Small-Town Weekends", blurb: "Amish country — the flea market, quilt shops, buggy rides, and family-style dinners. Most shops close Sundays; plan around it.", keys: "shipshewana amish flea market quilt buggy" },
+      { id: "french-lick", url: "french-lick.html", label: "French Lick", title: "French Lick, Indiana Weekend Guide | Hoosier Small-Town Weekends", blurb: "A historic resort town — the West Baden Springs Hotel, the casino, and the scenic railway through the hills.", keys: "french lick west baden springs hotel casino railway resort" },
+      { id: "corydon", url: "corydon.html", label: "Corydon", title: "Corydon, Indiana Weekend Guide | Hoosier Small-Town Weekends", blurb: "Indiana's first state capital — a historic town square, the capitol building, and caves and state parks a short drive away.", keys: "corydon first capital historic capitol caves" },
+      { id: "privacy", url: "privacy.html", label: "Privacy", title: "Privacy Policy | Hoosier Small-Town Weekends", blurb: "What this site collects (nothing, directly) and how to reach us.", keys: "privacy" },
+      { id: "disclosure", url: "disclosure.html", label: "Disclosure", title: "Affiliate Disclosure | Hoosier Small-Town Weekends", blurb: "How this site earns from booking and shopping links — and what it does not earn yet.", keys: "disclosure affiliate" }
+    ];
+    var FEATURED = ["nashville", "madison", "new-harmony", "shipshewana", "french-lick", "corydon"];
+    var FMETA = {
+      "nashville": { eyebrow: "Brown County", meta: "Art colony · State park · Fall color" },
+      "madison": { eyebrow: "Ohio River", meta: "Historic downtown · Riverfront" },
+      "new-harmony": { eyebrow: "Posey County", meta: "Gardens · Quiet streets · History" },
+      "shipshewana": { eyebrow: "Amish Country", meta: "Flea market · Quilts · Family dinners" },
+      "french-lick": { eyebrow: "Orange County", meta: "Resorts · Casino · Scenic railway" },
+      "corydon": { eyebrow: "Harrison County", meta: "First capital · Caves nearby" }
+    };
+    var tiles = document.getElementById("hometiles");
+    FEATURED.forEach(function (id) {
+      var p = PAGES.filter(function (x) { return x.id === id; })[0];
+      if (!p) return;
+      var a = document.createElement("a");
+      a.className = "tile"; a.href = p.url;
+      a.innerHTML = '<span class="eyebrow"></span><span class="t"></span><span class="d"></span><span class="meta"></span>';
+      a.querySelector(".eyebrow").textContent = FMETA[id].eyebrow;
+      a.querySelector(".t").textContent = p.title.replace(" | Hoosier Small-Town Weekends", "");
+      a.querySelector(".d").textContent = p.blurb;
+      a.querySelector(".meta").textContent = FMETA[id].meta;
+      tiles.appendChild(a);
+    });
+    function runSearch() {
+      var q = document.getElementById("homesearch").value.trim().toLowerCase();
+      var box = document.getElementById("searchresults");
+      box.innerHTML = "";
+      if (!q) return;
+      var hits = PAGES.filter(function (p) {
+        return (p.title + " " + p.blurb + " " + p.keys).toLowerCase().indexOf(q) !== -1;
+      });
+      if (!hits.length) {
+        box.innerHTML = '<div class="empty">No guide matches \u201c' + q.replace(/</g, "&lt;") + '\u201d yet \u2014 that search is exactly the kind of town this site adds next.</div>';
+        return;
+      }
+      var wrap = document.createElement("div");
+      wrap.className = "tiles";
+      hits.forEach(function (p) {
+        var a = document.createElement("a");
+        a.className = "tile"; a.href = p.url;
+        a.innerHTML = '<span class="t"></span><span class="d"></span>';
+        a.querySelector(".t").textContent = p.title.replace(" | Hoosier Small-Town Weekends", "");
+        a.querySelector(".d").textContent = p.blurb;
+        wrap.appendChild(a);
+      });
+      box.appendChild(wrap);
+    }
+    document.getElementById("homesearchbtn").addEventListener("click", runSearch);
+    document.getElementById("homesearch").addEventListener("keydown", function (e) { if (e.key === "Enter") runSearch(); });
+  </script>
+  <script>
+    (function () {
+      var btn = document.querySelector('.nav-toggle');
+      var header = document.querySelector('header.site');
+      if (!btn || !header) return;
+      btn.addEventListener('click', function () {
+        var open = header.classList.toggle('nav-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      header.querySelectorAll('nav.pages a').forEach(function (a) {
+        a.addEventListener('click', function () {
+          header.classList.remove('nav-open');
+          btn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

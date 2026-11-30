@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <title>Affiliate Disclosure | Hoosier Small-Town Weekends</title>
+  <meta name="description" content="How Hoosier Small-Town Weekends earns from booking and shopping links — and what it does not earn yet." />
+  <link rel="canonical" href="https://hoosier-small-town-weekends.vercel.app/disclosure.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <div class="brandrow">
+        <svg class="brandmark" viewBox="0 0 38 38" aria-hidden="true"><circle cx="19" cy="19" r="19" fill="#e8b23a"/><path d="M10 21 L19 12 L28 21 V29 H10 Z" fill="#152a44"/><rect x="16.5" y="22" width="5" height="7" fill="#f5f1e8"/></svg>
+        <div class="brandname">Hoosier Small-Town <span>Weekends</span></div>
+        <div class="brandsub">Indiana small towns — where to stay,<br />what to do &amp; where to eat</div>
+      </div>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="topnav">☰ Menu</button>
+      <nav class="pages" id="topnav" aria-label="Site pages"><a href="index.html">Home</a><a href="nashville.html">Nashville</a><a href="madison.html">Madison</a><a href="new-harmony.html">New Harmony</a><a href="shipshewana.html">Shipshewana</a><a href="french-lick.html">French Lick</a><a href="corydon.html">Corydon</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="page">
+      <div class="crumb">Hoosier Small-Town Weekends</div>
+      <h1 class="pagetitle">Affiliate Disclosure</h1>
+      <div class="prose">
+        <p>Hoosier Small-Town Weekends is free to read, and it stays free because some of the links on this site earn us a commission when you book or buy through them — at no extra cost to you.</p>
+        <h2>How it works</h2>
+        <p>When a guide links to a hotel, vacation rental, tour, or product, that link may be an affiliate link. If you click it and complete a booking or purchase, the booking site or retailer pays us a small percentage. The price you pay does not change.</p>
+        <h2>Current partners</h2>
+        <p>As of November 30, 2026:</p>
+        <ul>
+          <li><strong>Booking.com</strong> — application submitted November 30, 2026 and pending approval. Until it is approved, Booking.com links on this site are plain search links that earn nothing.</li>
+          <li><strong>Priceline</strong> — application submitted November 30, 2026 and pending approval. Same as above until approved.</li>
+          <li><strong>Amazon Associates</strong> — active. Gear links use our Associates tag.</li>
+          <li><strong>Viator and GetYourGuide</strong> — applications not yet submitted. Tour links are plain links until those are in place.</li>
+          <li><strong>Expedia</strong> — our application was declined in November 2026. There are no Expedia links on this site.</li>
+        </ul>
+        <h2>What we do not do</h2>
+        <p>We do not take payment from a hotel, restaurant, or attraction to rank it higher or to leave out a downside we know about. Prices on this site are typical ranges, verified before anything goes public, and a place is listed because it is worth a weekend — not because it pays us.</p>
+        <p>Questions? Email <a href="mailto:hoosierdiamonddirectory@gmail.com">hoosierdiamonddirectory@gmail.com</a>. Last updated November 30, 2026.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <span>Hoosier Small-Town Weekends — Indiana small-town weekend guides: where to stay, what to do, and where to eat.</span>
+      <span>Contact: <a href="mailto:hoosierdiamonddirectory@gmail.com">hoosierdiamonddirectory@gmail.com</a> · <a href="privacy.html">Privacy Policy</a> · <a href="disclosure.html">Affiliate Disclosure</a></span>
+      <span>Stays &amp; prices are typical ranges unless a rate is shown, verified before anything goes public.</span>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var btn = document.querySelector('.nav-toggle');
+      var header = document.querySelector('header.site');
+      if (!btn || !header) return;
+      btn.addEventListener('click', function () {
+        var open = header.classList.toggle('nav-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      header.querySelectorAll('nav.pages a').forEach(function (a) {
+        a.addEventListener('click', function () {
+          header.classList.remove('nav-open');
+          btn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

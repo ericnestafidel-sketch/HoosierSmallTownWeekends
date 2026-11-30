@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <title>Town Spotlights | Hoosier Small-Town Weekends</title>
+  <meta name="description" content="Every Town Spotlight from Hoosier Small-Town Weekends — one Indiana small town featured every 10 days, newest first." />
+  <link rel="canonical" href="https://hoosier-small-town-weekends.vercel.app/spotlights.html" />
+  <meta property="og:title" content="Town Spotlights | Hoosier Small-Town Weekends" />
+  <meta property="og:description" content="Every Town Spotlight from Hoosier Small-Town Weekends — one Indiana small town featured every 10 days, newest first." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hoosier-small-town-weekends.vercel.app/spotlights.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <div class="brandrow">
+        <svg class="brandmark" viewBox="0 0 38 38" aria-hidden="true"><circle cx="19" cy="19" r="19" fill="#e8b23a"/><path d="M10 21 L19 12 L28 21 V29 H10 Z" fill="#152a44"/><rect x="16.5" y="22" width="5" height="7" fill="#f5f1e8"/></svg>
+        <div class="brandname">Hoosier Small-Town <span>Weekends</span></div>
+        <div class="brandsub">Indiana small towns — where to stay,<br />what to do &amp; where to eat</div>
+      </div>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="topnav">☰ Menu</button>
+      <nav class="pages" id="topnav" aria-label="Site pages"><a href="index.html">Home</a><a href="spotlights.html" aria-current="page">Spotlights</a><a href="nashville.html">Nashville</a><a href="madison.html">Madison</a><a href="new-harmony.html">New Harmony</a><a href="shipshewana.html">Shipshewana</a><a href="french-lick.html">French Lick</a><a href="corydon.html">Corydon</a><a href="wabash.html">Wabash</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="page">
+      <div class="crumb">Hoosier Small-Town Weekends · Archive</div>
+      <h1 class="pagetitle">Town Spotlights</h1>
+      <p class="lede">One Indiana small town, featured every 10 days — the full weekend guide, with the restaurants, activities, and places to stay that make the town worth the drive. Newest first; every past spotlight stays up here.</p>
+
+      <section class="block">
+        <div class="grid">
+          <div class="card">
+            <h3><a href="wabash.html">Wabash, Indiana</a></h3>
+            <p class="meta">Spotlight #1 · Nov 30 – Dec 9, 2026</p>
+            <p class="note">Indiana's "First Electric City" — the small river town that lit the world in 1880, now a walkable downtown of two historic theatres, a free six-acre garden, and a proper steakhouse. Best for history lovers and show-night weekends at the Honeywell Center.</p>
+            <div class="cardfoot"><span class="fee">Charley Creek Inn from ~$149/night · Honeywell Center · Charley Creek Gardens</span></div>
+          </div>
+        </div>
+      </section>
+
+      <div class="callout"><strong>Coming next</strong>Nashville, Dec 10, 2026 — then Madison on Dec 20 and Crawfordsville on Dec 30. A new spotlight lands every 10 days.</div>
+    </section>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <span>Hoosier Small-Town Weekends — Indiana small-town weekend guides: where to stay, what to do, and where to eat.</span>
+      <span>Contact: <a href="mailto:hoosierdiamonddirectory@gmail.com">hoosierdiamonddirectory@gmail.com</a> · <a href="privacy.html">Privacy Policy</a> · <a href="disclosure.html">Affiliate Disclosure</a></span>
+      <span>Stays &amp; prices are typical ranges unless a rate is shown, verified before anything goes public.</span>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var btn = document.querySelector('.nav-toggle');
+      var header = document.querySelector('header.site');
+      if (!btn || !header) return;
+      btn.addEventListener('click', function () {
+        var open = header.classList.toggle('nav-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      header.querySelectorAll('nav.pages a').forEach(function (a) {
+        a.addEventListener('click', function () {
+          header.classList.remove('nav-open');
+          btn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

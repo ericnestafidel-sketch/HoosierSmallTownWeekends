@@ -10,10 +10,21 @@ Indiana small-town weekend travel guides: where to stay, what to do, and where t
 
 Nashville (Brown County), Madison, New Harmony, Shipshewana, French Lick, Corydon.
 
+## Spotlights (Eric, Nov 30, 2026 — one every 10 days)
+
+- #1 Wabash — Nov 30, 2026 (first spotlight, in progress)
+- #2 Nashville — Dec 10, 2026
+- #3 Madison — Dec 20, 2026
+- #4 Crawfordsville — Dec 30, 2026
+- After that, agent picks the next town.
+- Each spotlight features one town on the home page, with an archive at `spotlights.html` so visitors can go back to previous spotlights.
+- Every spotlight page has top restaurants, activities, and places to stay, with affiliate links on stays.
+- Cadence cron: `hstw-spotlight-every-10-days` (every 240h from Dec 10, 9:00 AM).
+
 ## Rules
 
 - Hands-off directory, same model as Hoosier Diamond Directory. Free accounts only, never spend money.
-- Anonymous — no Crawfordsville references, nothing that identifies the owner.
+- Anonymous — nothing that identifies the owner. Towns are covered like any other town, including Crawfordsville (spotlight #4); never state any personal connection to a town.
 - Light theme only.
 - Every listing verified against its own source before it goes public. Prices are typical ranges, not guarantees.
 - Same affiliate logins as the baseball directory (Booking.com + Priceline via CJ, Amazon tag `hoosierdiamon-20`). Expedia was declined Nov 29, 2026 — do not reapply for ~1–2 months. Vrbo on hold (Expedia Group). Viator + GetYourGuide direct applications still to do.

@@ -63,15 +63,15 @@ Nav tabs: Home, Spotlights, Northern Indiana, Central Indiana, Southern Indiana,
 - `hero-main-street.webp` — home hero image
 
 ## Photos (Eric, Nov 30, 2026 — real photos only)
-All photos on town guides must be REAL photos of the actual towns — no AI-generated images, ever. Town photos are Wikimedia Commons images, each with a credit line under the photo.
-- Nashville: Serge Melki (CC BY 2.0) — corner of Main Street
-- Madison: Warren LeMay (CC0) — Main Street
-- New Harmony: Timothy K Hamilton (CC BY 3.0) — downtown storefronts
-- Shipshewana: Tysto (public domain) — Amish buggy downtown
-- French Lick: Quentin Melson (CC BY-SA 4.0) — French Lick Springs Hotel
-- Corydon: Charles Edward (public domain) — downtown from Pilot Knob
-- Wabash: Diego Delso (CC BY-SA 3.0) — Wabash County Courthouse
-- Angola: Chris Light (CC BY-SA 4.0) — Pokagon toboggan run
+All photos on town guides must be REAL photos of the actual towns — no AI-generated images, ever. Town photos are Wikimedia Commons images, each with a credit line under the photo. (The Indiana Bigfoot Center photo on the Nashville guide is Eric's own photo.)
+- Nashville (6): Serge Melki (CC BY 2.0) — corner of Main Street; Paul J Everett (CC BY 2.0) — Brown County State Park fall trail; Diego Delso (CC BY-SA 3.0) — fire tower view; Quentin Melson (CC BY-SA 4.0) — Story Inn; Chris Light (CC BY-SA 4.0) — Abe Martin Lodge; Eric's photo — Indiana Bigfoot Center
+- Madison (6): Warren LeMay (CC0) — Main Street; William J Lackner (CC BY-SA 4.0) — Lanier Mansion; Chris Light (CC BY-SA 3.0) — Clifty Falls; Runner1928 (CC BY-SA 4.0) — Ohio River from Clifty Inn; Warren LeMay (CC0) — Jefferson County Courthouse; Chris Light (CC BY-SA 4.0) — Main Street / Ohio River Scenic Byway
+- New Harmony (6): Timothy K Hamilton (CC BY 3.0) — downtown storefronts; Sarah Ewart (CC BY-SA 3.0) — Roofless Church; Michael Gaebler (public domain) — Atheneum, 1979; Nyttend (public domain) — Harmonist Labyrinth; Nyttend (public domain) — Workingmen's Institute; Warren LeMay (CC BY-SA 2.0) — St. Stephen's Episcopal Church
+- Shipshewana (5): Tysto (public domain) — Amish buggy downtown; Tysto (public domain) — Blue Gate Restaurant; Chris Light (CC BY-SA 4.0) — Davis Mercantile; Bbeachy2001 (CC BY-SA 3.0) — Pumpkinvine Nature Trail; Tysto (public domain) — Yoder's Dutch Country Store
+- French Lick (6): Quentin Melson (CC BY-SA 4.0) — French Lick Springs Hotel; Nyttend (public domain) — West Baden Springs Hotel dome at dawn; Nyttend (public domain) — Springs Hotel side; Sarah Ewart (CC BY-SA 3.0) — Patoka Lake; Andie712b (CC BY 2.0) — casino floor; Upstateherd (CC BY-SA 4.0) — Springs Hotel at night
+- Corydon (5): Charles Edward (public domain) — downtown from Pilot Knob; Cool10191 (public domain) — Kintner House Inn; Bedford (public domain) — Squire Boone Caverns mill; W.marsh (CC BY-SA 3.0) — Old Capitol; FTSKfan (public domain) — Harrison County Courthouse
+- Wabash (6): Diego Delso (CC BY-SA 3.0) — Wabash County Courthouse; David Wilson (CC BY 2.0) — Charley Creek Inn lobby; Nyttend (public domain) — Honeywell Center; Diego Delso (CC BY-SA 3.0) — Eagles Theatre; David Wilson (CC BY 2.0) — Market Street Square; Diego Delso (CC BY-SA 3.0) — City Hall
+- Angola (5): Chris Light (CC BY-SA 4.0) — Pokagon toboggan run; Chris Light (CC BY-SA 4.0) — Potawatomi Inn in winter; Wikimedia Commons (public domain) — downtown Angola; MrHarman (CC BY-SA 4.0) — Steuben County Courthouse; MrHarman (CC BY-SA 3.0) — Pokagon beach house
 - Home hero: Sarah Stierch (CC BY 4.0) — Nashville Main Street in fall
 
 ## Facebook

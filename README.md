@@ -73,3 +73,11 @@ All photos on town guides must be REAL photos of the actual towns — no AI-gene
 - Wabash: Diego Delso (CC BY-SA 3.0) — Wabash County Courthouse
 - Angola: Chris Light (CC BY-SA 4.0) — Pokagon toboggan run
 - Home hero: Sarah Stierch (CC BY 4.0) — Nashville Main Street in fall
+
+## Facebook
+
+Page: Hoosier Small-Town Weekends — https://www.facebook.com/profile.php?id=61596941437166 (Page ID 61596941437166, Travel agency). Bio: "Indiana small-town weekend guides — where to stay, what to do, and where to eat." Website + contact email (hoosierdiamonddirectory@gmail.com) set.
+
+Groups joined as the page (Nov 30): Indiana Travel & Road Trips, Indiana Road Trips, Things to do in Indiana, Things to do in Central Indiana, Things to Do in Brown County. Pending admin approval: Road Trips to National Parks, State Parks and Historic Sites. Backroads of Indiana does not allow Pages to join — left alone, never joined as Eric's personal profile.
+
+Post and reply as the page, never as Eric's personal profile or the baseball directory's page. Original posts max 1 per group per 15 days; replies to people's questions any time warranted.

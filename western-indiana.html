@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <title>Western Indiana Weekend Guides | Hoosier Small-Town Weekends</title>
+  <meta name="description" content="Weekend guides for western Indiana small towns — Crawfordsville is coming Jan 9, 2027, with more Wabash River and college towns on the list." />
+  <link rel="canonical" href="https://hoosier-small-town-weekends.vercel.app/western-indiana.html" />
+  <meta property="og:title" content="Western Indiana Weekend Guides | Hoosier Small-Town Weekends" />
+  <meta property="og:description" content="Weekend guides for western Indiana small towns — Crawfordsville is coming Jan 9, 2027, with more Wabash River and college towns on the list." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hoosier-small-town-weekends.vercel.app/western-indiana.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <div class="brandrow">
+        <svg class="brandmark" viewBox="0 0 38 38" aria-hidden="true"><circle cx="19" cy="19" r="19" fill="#e8b23a"/><path d="M10 21 L19 12 L28 21 V29 H10 Z" fill="#152a44"/><rect x="16.5" y="22" width="5" height="7" fill="#f5f1e8"/></svg>
+        <div class="brandname">Hoosier Small-Town <span>Weekends</span></div>
+        <div class="brandsub">Indiana small towns — where to stay,<br />what to do &amp; where to eat</div>
+      </div>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="topnav">☰ Menu</button>
+      <nav class="pages" id="topnav" aria-label="Site pages"><a href="index.html">Home</a><a href="spotlights.html">Spotlights</a><a href="northern-indiana.html">Northern Indiana</a><a href="central-indiana.html">Central Indiana</a><a href="southern-indiana.html">Southern Indiana</a><a href="western-indiana.html" aria-current="page">Western Indiana</a><a href="eastern-indiana.html">Eastern Indiana</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="page">
+      <div class="crumb">Region · Western Indiana</div>
+      <h1 class="pagetitle">Western Indiana</h1>
+      <p class="lede">The west side of the state — Wabash River towns, college towns, and county-seat squares along I-74 and US-40.</p>
+      <section class="block">
+        <h2>Towns coming to this region</h2>
+        <div class="prose">
+          <ul>
+            <li><strong>Crawfordsville</strong> — the first western Indiana guide, coming with the Jan 9, 2027 spotlight.</li>
+            <li><strong>Terre Haute, Lafayette, and Greencastle</strong> — on the list for later guides.</li>
+          </ul>
+        </div>
+        <p class="affnote" style="margin-top:12px;">No western Indiana guides are published yet — check back after the Crawfordsville spotlight on Jan 9.</p>
+      </section>
+    </section>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <span>Hoosier Small-Town Weekends — Indiana small-town weekend guides: where to stay, what to do, and where to eat.</span>
+      <span>Contact: <a href="mailto:hoosierdiamonddirectory@gmail.com">hoosierdiamonddirectory@gmail.com</a> · <a href="privacy.html">Privacy Policy</a> · <a href="disclosure.html">Affiliate Disclosure</a></span>
+      <span>Stays &amp; prices are typical ranges unless a rate is shown, verified before anything goes public.</span>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var btn = document.querySelector('.nav-toggle');
+      var header = document.querySelector('header.site');
+      if (!btn || !header) return;
+      btn.addEventListener('click', function () {
+        var open = header.classList.toggle('nav-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      header.querySelectorAll('nav.pages a').forEach(function (a) {
+        a.addEventListener('click', function () {
+          header.classList.remove('nav-open');
+          btn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

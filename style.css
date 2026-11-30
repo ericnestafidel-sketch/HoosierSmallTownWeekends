@@ -20,7 +20,12 @@
 }
 html { scroll-behavior: smooth; }
 body {
-  margin: 0; background: var(--bg); color: var(--ink);
+  margin: 0;
+  background:
+    radial-gradient(1200px 480px at 50% -8%, rgba(192,138,30,.16), transparent 62%),
+    linear-gradient(180deg, #faf5e9 0%, #f5f1e8 240px, #ece3cd 100%);
+  background-attachment: fixed;
+  color: var(--ink);
   font-family: "Public Sans", system-ui, -apple-system, sans-serif;
   font-size: 16px; line-height: 1.55;
 }

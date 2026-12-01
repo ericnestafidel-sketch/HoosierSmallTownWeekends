@@ -17,6 +17,8 @@ Nashville (Brown County), Madison, New Harmony, Shipshewana, French Lick, Corydo
 - #3 Nashville — Dec 20, 2026
 - #4 Madison — Dec 30, 2026
 - #5 Crawfordsville — Jan 9, 2027
+- #6 French Lick — Jan 19, 2027 (Eric's pick, Dec 1, 2026)
+- #7 Marengo — Jan 29, 2027 (follows French Lick)
 - After that, agent picks the next town.
 - Each spotlight features one town on the home page, with an archive at `spotlights.html` so visitors can go back to previous spotlights.
 - Every spotlight page has top restaurants, activities, and places to stay, with affiliate links on stays.

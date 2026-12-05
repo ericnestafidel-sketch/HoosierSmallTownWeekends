@@ -30,7 +30,7 @@ Nav tabs: Home, Spotlights, Northern Indiana, Central Indiana, Southern Indiana,
 
 - Northern Indiana: Angola, Shipshewana, Winona Lake, Peru
 - Central Indiana: Wabash
-- Southern Indiana: Nashville, Madison, New Harmony, French Lick, Corydon (more coming: Metamora, Santa Claus)
+- Southern Indiana: Nashville, Madison, New Harmony, French Lick, Corydon, Santa Claus, Metamora
 - Western Indiana: none yet — Crawfordsville is the Jan 9 spotlight (more coming: Greencastle)
 - Eastern Indiana: Richmond, Muncie
 
@@ -76,6 +76,7 @@ All photos on town guides must be REAL photos of the actual towns — no AI-gene
 - Wabash (6): Diego Delso (CC BY-SA 3.0) — Wabash County Courthouse; David Wilson (CC BY 2.0) — Charley Creek Inn lobby; Nyttend (public domain) — Honeywell Center; Diego Delso (CC BY-SA 3.0) — Eagles Theatre; David Wilson (CC BY 2.0) — Market Street Square; Diego Delso (CC BY-SA 3.0) — City Hall
 - Angola (5): Chris Light (CC BY-SA 4.0) — Pokagon toboggan run; Chris Light (CC BY-SA 4.0) — Potawatomi Inn in winter; Wikimedia Commons (public domain) — downtown Angola; MrHarman (CC BY-SA 4.0) — Steuben County Courthouse; MrHarman (CC BY-SA 3.0) — Pokagon beach house
 - Trails (7): Chris Light (CC BY-SA 4.0) — Portland Arch + arch trail; MrBook (CC BY-SA 3.0) — Pine Hills, Shades; Daniel Schwen (CC BY-SA 4.0) — Turkey Run; Chris Light (CC BY-SA 3.0) — Clifty Falls; Nyttend (public domain) — Limberlost cabin (the historic site, not the swamp — no good Commons photo of the swamp itself exists)
+- Metamora (4): Chris Flook (CC BY-SA 4.0) — downtown storefronts; w_lemay (CC BY-SA 2.0) — Grist Mill, Duck Creek Aqueduct, Whitewater Canal at Lock 25
 - Home hero: Sarah Stierch (CC BY 4.0) — Nashville Main Street in fall
 
 ## Facebook

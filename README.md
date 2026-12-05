@@ -28,7 +28,7 @@ Nashville (Brown County), Madison, New Harmony, Shipshewana, French Lick, Corydo
 
 Nav tabs: Home, Spotlights, Northern Indiana, Central Indiana, Southern Indiana, Western Indiana, Eastern Indiana. Each region page lists its towns with links; town pages highlight their region in the nav. New town guides get added to their region page (and the search registry) in the same job.
 
-- Northern Indiana: Angola, Shipshewana (more coming: Winona Lake, Peru)
+- Northern Indiana: Angola, Shipshewana, Winona Lake, Peru
 - Central Indiana: Wabash
 - Southern Indiana: Nashville, Madison, New Harmony, French Lick, Corydon (more coming: Metamora, Santa Claus)
 - Western Indiana: none yet — Crawfordsville is the Jan 9 spotlight (more coming: Greencastle)

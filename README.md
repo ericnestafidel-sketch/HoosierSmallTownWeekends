@@ -28,7 +28,7 @@ Nashville (Brown County), Madison, New Harmony, Shipshewana, French Lick, Corydo
 
 Nav tabs: Home, Spotlights, Northern Indiana, Central Indiana, Southern Indiana, Western Indiana, Eastern Indiana. Each region page lists its towns with links; town pages highlight their region in the nav. New town guides get added to their region page (and the search registry) in the same job.
 
-- Northern Indiana: Angola, Shipshewana, Winona Lake, Peru
+- Northern Indiana: Angola, Shipshewana, Winona Lake, Peru, Auburn
 - Central Indiana: Wabash
 - Southern Indiana: Nashville, Madison, New Harmony, French Lick, Corydon, Santa Claus, Metamora
 - Western Indiana: Greencastle — Crawfordsville is the Jan 9 spotlight
@@ -78,6 +78,7 @@ All photos on town guides must be REAL photos of the actual towns — no AI-gene
 - Trails (7): Chris Light (CC BY-SA 4.0) — Portland Arch + arch trail; MrBook (CC BY-SA 3.0) — Pine Hills, Shades; Daniel Schwen (CC BY-SA 4.0) — Turkey Run; Chris Light (CC BY-SA 3.0) — Clifty Falls; Nyttend (public domain) — Limberlost cabin (the historic site, not the swamp — no good Commons photo of the swamp itself exists)
 - Metamora (4): Chris Flook (CC BY-SA 4.0) — downtown storefronts; w_lemay (CC BY-SA 2.0) — Grist Mill, Duck Creek Aqueduct, Whitewater Canal at Lock 25
 - Greencastle (5): WhisperToMe (public domain) — Putnam County Courthouse; Chris Light (CC BY-SA 4.0) — courthouse side + V-1 memorial; Macgregr (public domain) — East College, DePauw; Rodney Campbell (CC BY 2.0) — Cataract Falls Covered Bridge; Chris Light (CC BY-SA 3.0) — Doughboy statue on the square
+- Auburn (5): ElleFire87 (CC BY-SA 4.0) — ACD Museum exterior + museum entrance with three classics; Derek Jensen (Tysto) (public domain) — DeKalb County Courthouse at night; Michael Walter (CC BY-SA 3.0) — South Main Street downtown; Sicnag (CC BY 2.0) — 1936 Cord 810 in the museum
 - Home hero: Sarah Stierch (CC BY 4.0) — Nashville Main Street in fall
 
 ## Facebook

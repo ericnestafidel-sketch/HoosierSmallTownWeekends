@@ -21,7 +21,18 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 07 Dec 2026 10:10:00 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:30:00 -0500</lastBuildDate>
+    <item>
+      <title>Ring In 2027 the Small-Town Way</title>
+      <description>Pax and Jordan on ringing in 2027 the small-town way — New Year's Eve in French Lick, New Harmony, Pokagon, and Brown County.</description>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 -0500</pubDate>
+      <guid>https://hoosier-small-town-weekends.vercel.app/episode-2-ring-in-2027.mp3</guid>
+      <enclosure url="https://hoosier-small-town-weekends.vercel.app/episode-2-ring-in-2027.mp3" length="8984574" type="audio/mpeg" />
+      <itunes:duration>9:20</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>A small-town Indiana Christmas</title>
       <description>Eighteen Indiana small towns doing Christmas — Metamora's lantern-lit canal walk, Auburn's free Christmas at the Rotunda, Danville's Winterland lights, Richmond's Annie and symphony, Columbus Country Christmas, the Marengo cave market, Muncie's theatre weekend, French Lick's half-million lights, Shipshewana's Lights of Joy, the Pokagon toboggan run, and the Santa Claus parade on December 12. Every date and price is the verified one from our two Christmas guides.</description>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <atom:link href="https://hoosier-small-town-weekends.vercel.app/podcast.xml" rel="self" type="application/rss+xml" />
+    <title>Hoosier Small-Town Weekends</title>
+    <link>https://hoosier-small-town-weekends.vercel.app/podcasts.html</link>
+    <description>Two hosts, about ten minutes, twice a week — Mondays and Thursdays. One Indiana small town at a time: where to stay, what to do, and where to eat.</description>
+    <language>en-us</language>
+    <copyright>Hoosier Small-Town Weekends</copyright>
+    <managingEditor>hoosierdiamonddirectory@gmail.com (Hoosier Small-Town Weekends)</managingEditor>
+    <itunes:author>Hoosier Small-Town Weekends</itunes:author>
+    <itunes:owner>
+      <itunes:name>Hoosier Small-Town Weekends</itunes:name>
+      <itunes:email>hoosierdiamonddirectory@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://hoosier-small-town-weekends.vercel.app/podcast-cover-christmas.jpg" />
+    <itunes:category text="Society &amp; Culture">
+      <itunes:category text="Travel" />
+    </itunes:category>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <lastBuildDate>Mon, 07 Dec 2026 10:10:00 -0500</lastBuildDate>
+    <item>
+      <title>A small-town Indiana Christmas</title>
+      <description>Eighteen Indiana small towns doing Christmas — Metamora's lantern-lit canal walk, Auburn's free Christmas at the Rotunda, Danville's Winterland lights, Richmond's Annie and symphony, Columbus Country Christmas, the Marengo cave market, Muncie's theatre weekend, French Lick's half-million lights, Shipshewana's Lights of Joy, the Pokagon toboggan run, and the Santa Claus parade on December 12. Every date and price is the verified one from our two Christmas guides.</description>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 -0500</pubDate>
+      <guid>https://hoosier-small-town-weekends.vercel.app/episode-1-christmas.mp3</guid>
+      <enclosure url="https://hoosier-small-town-weekends.vercel.app/episode-1-christmas.mp3" length="10210302" type="audio/mpeg" />
+      <itunes:duration>10:36</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+  </channel>
+</rss>

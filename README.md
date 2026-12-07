@@ -28,7 +28,7 @@ Nashville (Brown County), Madison, New Harmony, Shipshewana, French Lick, Corydo
 
 Nav tabs: Home, Spotlights, Northern Indiana, Central Indiana, Southern Indiana, Western Indiana, Eastern Indiana. Each region page lists its towns with links; town pages highlight their region in the nav. New town guides get added to their region page (and the search registry) in the same job.
 
-- Northern Indiana: Angola, Shipshewana, Winona Lake, Peru, Auburn
+- Northern Indiana: Angola, Shipshewana, Winona Lake, Peru, Auburn, Goshen
 - Central Indiana: Wabash, Danville
 - Southern Indiana: Nashville, Madison, New Harmony, French Lick, Corydon, Santa Claus, Metamora, Columbus
 - Western Indiana: Greencastle — Crawfordsville is the Jan 9 spotlight
@@ -80,6 +80,7 @@ All photos on town guides must be REAL photos of the actual towns — no AI-gene
 - Greencastle (5): WhisperToMe (public domain) — Putnam County Courthouse; Chris Light (CC BY-SA 4.0) — courthouse side + V-1 memorial; Macgregr (public domain) — East College, DePauw; Rodney Campbell (CC BY 2.0) — Cataract Falls Covered Bridge; Chris Light (CC BY-SA 3.0) — Doughboy statue on the square
 - Columbus (5): RichardMcCoy (CC BY-SA 3.0) — Cleo Rogers Memorial Library + Henry Moore Large Arch; Nancy Aurand-Humpf (CC BY-SA 4.0) — North Christian Church spire with magnolias; T G Hess (CC BY-SA 4.0) — First Christian Church bell tower; born1945 (CC BY 2.0) — Crump Theatre; formulanone (CC BY-SA 2.0) — aerial (B&W, secondary only)
 - Auburn (5): ElleFire87 (CC BY-SA 4.0) — ACD Museum exterior + museum entrance with three classics; Derek Jensen (Tysto) (public domain) — DeKalb County Courthouse at night; Michael Walter (CC BY-SA 3.0) — South Main Street downtown; Sicnag (CC BY 2.0) — 1936 Cord 810 in the museum
+- Goshen (4): Jon Konrath (CC BY 2.0) — Main Street at Lincoln Avenue; Derek Jensen (Tysto) (public domain) — Elkhart County Courthouse + downtown storefronts, 102 S Main (2005, secondary only); Nyttend (public domain) — former Carnegie library, now City Hall
 - Danville (4): Nyttend (public domain) — Hendricks County Courthouse closeup + Jail and Sheriff's Residence (museum) + Twin Bridges; Paul J Everett (CC BY 2.0) — courthouse wide view
 - Home hero: Sarah Stierch (CC BY 4.0) — Nashville Main Street in fall
 

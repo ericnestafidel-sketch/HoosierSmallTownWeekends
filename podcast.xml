@@ -21,7 +21,18 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 07 Dec 2026 10:30:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:23:00 -0500</lastBuildDate>
+    <item>
+      <title>Angola: Forty-Two Miles an Hour Down Pokagon's Toboggan Run</title>
+      <description>Pax and Jordan on a winter weekend in Angola, Indiana — the Pokagon toboggan run, downtown's Mound, Lake James, and where to stay and eat.</description>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 -0500</pubDate>
+      <guid>https://hoosier-small-town-weekends.vercel.app/episode-3-angola.mp3</guid>
+      <enclosure url="https://hoosier-small-town-weekends.vercel.app/episode-3-angola.mp3" length="11457150" type="audio/mpeg" />
+      <itunes:duration>11:54</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Ring In 2027 the Small-Town Way</title>
       <description>Pax and Jordan on ringing in 2027 the small-town way — New Year's Eve in French Lick, New Harmony, Pokagon, and Brown County.</description>

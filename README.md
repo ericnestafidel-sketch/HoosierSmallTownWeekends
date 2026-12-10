@@ -13,8 +13,8 @@ Nashville (Brown County), Madison, New Harmony, Shipshewana, French Lick, Corydo
 ## Spotlights (Eric, Nov 30, 2026 — one every 10 days)
 
 - #1 Wabash — Nov 30, 2026 (first spotlight, live)
-- #2 Angola — Dec 10, 2026 (spotlight hook: Pokagon State Park toboggan run; guide in progress)
-- #3 Nashville — Dec 20, 2026
+- #2 Angola — Dec 10, 2026 (spotlight hook: Pokagon State Park toboggan run; guide live, featured on home page)
+- #3 Nashville — Dec 20, 2026 (next)
 - #4 Madison — Dec 30, 2026
 - #5 Crawfordsville — Jan 9, 2027
 - #6 French Lick — Jan 19, 2027 (Eric's pick, Dec 1, 2026)

@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <title>Which Indiana Small Town Is Your Weekend? | Hoosier Small-Town Weekends</title>
+  <meta name="description" content="Six questions, sixty seconds: tell us who is coming, what you want, and how far you will drive, and we will match you to one of 21 Indiana small towns — with its guide and a place to stay." />
+  <link rel="canonical" href="https://hoosier-small-town-weekends.vercel.app/which-indiana-small-town.html" />
+  <meta property="og:title" content="Which Indiana Small Town Is Your Weekend? | Hoosier Small-Town Weekends" />
+  <meta property="og:description" content="Six questions, sixty seconds — get matched to one of 21 Indiana small towns, with its guide and a place to stay." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hoosier-small-town-weekends.vercel.app/which-indiana-small-town.html" />
+  <meta property="og:image" content="https://hoosier-small-town-weekends.vercel.app/nashville.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="/_vercel/insights/script.js"></script>
+  <style>
+    .quiz-progress { height: 8px; background: #e7dfd0; border-radius: 99px; overflow: hidden; margin: 6px 0 18px; }
+    .quiz-progress span { display: block; height: 100%; width: 0; background: #b23a26; border-radius: 99px; transition: width .3s ease; }
+    .quiz-step { color: #b23a26; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; font-size: .8rem; margin: 0 0 4px; }
+    .quiz-q { font-family: Fraunces, Georgia, serif; font-size: 1.55rem; line-height: 1.2; color: #152a44; margin: 0 0 16px; }
+    .quiz-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .quiz-opts button { font: inherit; font-weight: 700; text-align: left; background: #fffdf7; color: #152a44; border: 2px solid #d8cdb4; border-radius: 12px; padding: 16px; cursor: pointer; }
+    .quiz-opts button:hover, .quiz-opts button:focus-visible { border-color: #b23a26; background: #fdf3e3; }
+    .quiz-result img { width: 100%; height: auto; border-radius: 12px; display: block; }
+    .quiz-result h3 { font-family: Fraunces, Georgia, serif; font-size: 2rem; color: #152a44; margin: 14px 0 6px; }
+    .quiz-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    .quiz-actions .btn { display: inline-block; }
+    .quiz-retake { font: inherit; font-weight: 700; background: none; border: none; color: #b23a26; cursor: pointer; padding: 10px 4px; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <div class="brandrow">
+        <svg class="brandmark" viewBox="0 0 38 38" aria-hidden="true"><circle cx="19" cy="19" r="19" fill="#e8b23a"/><path d="M10 21 L19 12 L28 21 V29 H10 Z" fill="#152a44"/><rect x="16.5" y="22" width="5" height="7" fill="#f5f1e8"/></svg>
+        <div class="brandname">Hoosier Small-Town <span>Weekends</span></div>
+        <div class="brandsub">Indiana small towns — where to stay,<br />what to do &amp; where to eat</div>
+      </div>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="topnav">☰ Menu</button>
+      <nav class="pages" id="topnav" aria-label="Site pages"><a href="index.html">Home</a><a href="spotlights.html">Spotlights</a><a href="northern-indiana.html">Northern Indiana</a><a href="central-indiana.html">Central Indiana</a><a href="southern-indiana.html">Southern Indiana</a><a href="western-indiana.html">Western Indiana</a><a href="eastern-indiana.html">Eastern Indiana</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="page">
+      <div class="crumb">Hoosier Small-Town Weekends · Planning tools</div>
+      <h1 class="pagetitle">Which Indiana Small Town Is Your Weekend?</h1>
+      <p class="lede">Pick the wrong small town and the weekend fights you the whole way. Choose a quiet, early-to-bed town when you wanted a packed festival weekend and you will be bored by Saturday noon. Choose the festival town when you wanted to slow down and you will spend the weekend standing in lines. There are 21 towns on this site and every one of them is the right answer for somebody — the trick is matching the town to the trip you actually want. Six questions, sixty seconds, and we will point you at your town, its guide, and a place to stay.</p>
+      <div class="ataglance">
+        <div><strong>6 questions</strong><span>Who, what, pace, budget, season, drive</span></div>
+        <div><strong>60 seconds</strong><span>No sign-up, no email, no catch</span></div>
+        <div><strong>21 towns</strong><span>Every guide town can be your match</span></div>
+        <div><strong>Guide + stay</strong><span>Your result links to both</span></div>
+      </div>
+
+      <img class="townphoto" src="nashville.jpg" alt="Corner of Main Street in downtown Nashville, Indiana">
+      <p class="photocredit">Downtown Nashville, Indiana. Photo: Serge Melki, via Wikimedia Commons (CC BY 2.0)</p>
+
+      <section class="block" id="quiz">
+        <h2>Take the quiz</h2>
+        <div class="quiz-progress" aria-hidden="true"><span id="quizbar"></span></div>
+        <div id="quizbody"></div>
+        <p class="note" style="margin-top:14px;">Stay links in your result are tracked Expedia affiliate links that may earn us a commission at no extra cost to you — see our <a href="disclosure.html">Affiliate Disclosure</a>. Stay prices move with the season; each town guide shows the rate we verified and the date we checked it.</p>
+      </section>
+
+      <section class="block">
+        <h2>All 21 towns, if you would rather browse</h2>
+        <p class="sub">Every town the quiz can match you to, with its weekend guide. Drive times are typical, town-center to town-center from Indianapolis.</p>
+        <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));">
+          <div class="card"><h3><a href="angola.html">Angola</a></h3><p class="note">2h 25m from Indy · Pokagon toboggan run and lake country</p></div>
+          <div class="card"><h3><a href="auburn.html">Auburn</a></h3><p class="note">2h 08m from Indy · Classic cars and the ACD Museum</p></div>
+          <div class="card"><h3><a href="columbus.html">Columbus</a></h3><p class="note">43m from Indy · A world-class architecture town</p></div>
+          <div class="card"><h3><a href="corydon.html">Corydon</a></h3><p class="note">1h 55m from Indy · Indiana&rsquo;s first state capital</p></div>
+          <div class="card"><h3><a href="danville.html">Danville</a></h3><p class="note">33m from Indy · A courthouse square close to home</p></div>
+          <div class="card"><h3><a href="french-lick.html">French Lick</a></h3><p class="note">1h 50m from Indy · Grand resort hotels and mineral springs</p></div>
+          <div class="card"><h3><a href="goshen.html">Goshen</a></h3><p class="note">2h 37m from Indy · Amish country food and a maple-city downtown</p></div>
+          <div class="card"><h3><a href="greencastle.html">Greencastle</a></h3><p class="note">49m from Indy · DePauw, covered bridges and quiet roads</p></div>
+          <div class="card"><h3><a href="madison.html">Madison</a></h3><p class="note">1h 37m from Indy · Historic homes on the Ohio River</p></div>
+          <div class="card"><h3><a href="marengo.html">Marengo</a></h3><p class="note">2h 02m from Indy · Caves, caverns and Patoka Lake</p></div>
+          <div class="card"><h3><a href="metamora.html">Metamora</a></h3><p class="note">1h 07m from Indy · A canal town that time kept</p></div>
+          <div class="card"><h3><a href="muncie.html">Muncie</a></h3><p class="note">1h 04m from Indy · Ball State, Minnetrista and family stops</p></div>
+          <div class="card"><h3><a href="nashville.html">Nashville</a></h3><p class="note">56m from Indy · Galleries and shops in the Brown County hills</p></div>
+          <div class="card"><h3><a href="new-harmony.html">New Harmony</a></h3><p class="note">2h 35m from Indy · A utopian village on the Wabash River</p></div>
+          <div class="card"><h3><a href="peru.html">Peru</a></h3><p class="note">1h 21m from Indy · Circus history on the Wabash River</p></div>
+          <div class="card"><h3><a href="richmond.html">Richmond</a></h3><p class="note">1h 13m from Indy · Old National Road history and roses</p></div>
+          <div class="card"><h3><a href="santa-claus.html">Santa Claus</a></h3><p class="note">2h 23m from Indy · Christmas all year, Holiday World in summer</p></div>
+          <div class="card"><h3><a href="shipshewana.html">Shipshewana</a></h3><p class="note">2h 46m from Indy · Amish country, flea market and family-style food</p></div>
+          <div class="card"><h3><a href="valparaiso.html">Valparaiso</a></h3><p class="note">2h 21m from Indy · A lively downtown near the Dunes</p></div>
+          <div class="card"><h3><a href="wabash.html">Wabash</a></h3><p class="note">1h 31m from Indy · The Eagles Theatre and a first-lit city</p></div>
+          <div class="card"><h3><a href="winona-lake.html">Winona Lake</a></h3><p class="note">2h 10m from Indy · A village on the lake, made for slow mornings</p></div>
+        </div>
+        <p class="note" style="margin-top:14px;">Already know your town? See <a href="weekend-trip-cost-estimator.html">what the weekend will cost</a>, or check <a href="indiana-events-calendar.html">what is on this weekend</a> before you go.</p>
+      </section>
+    </section>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <span>Hoosier Small-Town Weekends — Indiana small-town weekend guides: where to stay, what to do, and where to eat.</span>
+      <span><a href="about.html">About</a> · <a href="contact.html">Contact</a> · <a href="mailto:hoosierdiamonddirectory@gmail.com">hoosierdiamonddirectory@gmail.com</a> · <a href="privacy.html">Privacy Policy</a> · <a href="disclosure.html">Affiliate Disclosure</a></span>
+      <span>Stays &amp; prices are typical ranges unless a rate is shown, verified before anything goes public.</span>
+    </div>
+  </footer>
+  <script>
+    var QUESTIONS = [
+      { key: "who", q: "Who is coming with you?", opts: [
+        ["couple", "Just the two of us"],
+        ["family", "The whole family, kids included"],
+        ["friends", "A group of friends"],
+        ["solo", "Just me"]
+      ]},
+      { key: "want", q: "What do you want most from the weekend?", opts: [
+        ["art", "Art, shops and browsing"],
+        ["history", "History you can walk through"],
+        ["outdoors", "Outdoors — trails, lakes, caves"],
+        ["food", "Great food and a good drink"]
+      ]},
+      { key: "pace", q: "Pick your pace.", opts: [
+        ["slow", "Slow and cozy"],
+        ["packed", "Packed — see it all"]
+      ]},
+      { key: "budget", q: "What feels right for the stay, per night?", opts: [
+        ["budget", "Under $100"],
+        ["mid", "$100 to $150"],
+        ["splurge", "Splurge a little"]
+      ]},
+      { key: "season", q: "When are you going?", opts: [
+        ["winter", "Winter, for the lights"],
+        ["spring", "Spring"],
+        ["summer", "Summer"],
+        ["fall", "Fall color"]
+      ]},
+      { key: "drive", q: "How far will you drive from Indianapolis?", opts: [
+        ["under1", "Under an hour"],
+        ["1to2", "One to two hours"],
+        ["far", "Anywhere in Indiana"]
+      ]}
+    ];
+    var WEIGHTS = { want: 3, who: 2, season: 2, pace: 1, budget: 1, drive: 1 };
+    var TOWNS = {
+      "angola": { name: "Angola", drive: "2h 25m", photo: "angola.jpg", alt: "Downtown Angola, Indiana", blurb: "Pokagon State Park, the refrigerated toboggan run and a county full of lakes — Indiana's winter-and-water town.", stay: "Wingate by Wyndham Angola", stayHref: "https://expedia.com/affiliate?siteid=1&landingPage=https%3A%2F%2Fwww.expedia.com%2FAngola-Hotels-Wingate-By-Wyndham-Angola.h36338413.Hotel-Information&camref=1100l6A87P&creativeref=1100l68075&adref=PZt3UzJURK", tags: { who: ["family"], want: ["outdoors"], pace: ["packed"], budget: ["mid"], season: ["winter"], drive: ["far"] } },
+      "auburn": { name: "Auburn", drive: "2h 08m", photo: "auburn-acd-museum.jpg", alt: "Auburn Cord Duesenberg Automobile Museum in Auburn, Indiana", blurb: "The classic-car capital: the Auburn Cord Duesenberg Museum and a Labor Day weekend built around beautiful machines.", stay: "Hampton Inn Auburn", stayHref: "https://expedia.com/affiliate?siteid=1&landingPage=https%3A%2F%2Fwww.expedia.com%2FFort-Wayne-Hotels-Hampton-Inn-Auburn.h2184979.Hotel-Information&camref=1100l6A87P&creativeref=1100l68075&adref=PZGYXKuIbn", tags: { who: ["friends"], want: ["history"], pace: ["packed"], budget: ["mid"], season: ["summer"], drive: ["far"] } },
+      "columbus": { name: "Columbus", drive: "43m", photo: "columbus-library-arch.jpg", alt: "The arch outside the Bartholomew County Public Library in Columbus, Indiana", blurb: "A small city with world-class architecture on nearly every corner — and only 43 minutes from Indianapolis.", stay: "Hotel Indigo Columbus Architectural Center", stayHref: "https://expedia.com/affiliate?siteid=1&landingPage=https%3A%2F%2Fwww.expedia.com%2FColumbus-Hotels-Hotel-Indigo-Columbus-Architectural-Center.h1738468.Hotel-Information&camref=1100l6A87P&creativeref=1100l68075&adref=PZXRELCTFK", tags: { who: ["couple", "friends"], want: ["art"], pace: ["packed"], budget: ["mid"], season: ["spring"], drive: ["under1"] } },
+      "corydon": { name: "Corydon", drive: "1h 55m", photo: "corydon.jpg", alt: "Downtown Corydon, Indiana", blurb: "Indiana's first state capital, with the old capitol building on the square and cave country all around.", stay: "Hampton Inn Corydon", stayHref: "https://expedia.com/affiliate?siteid=1&landingPage=https%3A%2F%2Fwww.expedia.com%2FCorydon-Hotels-Hampton-Inn-Corydon.h203577.Hotel-Information&camref=1100l6A87P&creativeref=1100l68075&adref=PZ6NhckitM", tags: { who: ["family"], want: ["history"], pace: ["packed"], budget: ["mid"], season: ["spring"], drive: ["1to2"] } },
+      "danville": { name: "Danville", drive: "33m", photo: "danville-courthouse-closeup.jpg", alt: "The Hendricks County Courthouse in Danville, Indiana", blurb: "A courthouse square, local shops and an easy half-hour drive — the small-town weekend that fits between Fridays.", stay: "Hampton Inn Indianapolis-SW/Plainfield", stayHref: "https://expedia.com/affiliate?siteid=1&landingPage=https%3A%2F%2Fwww.expedia.com%2FIndianapolis-Hotels-Hampton-Inn-Indianapolis-Swplainfield.h328175.Hotel-Information&camref=1100l6A87P&creativeref=1100l68075&adref=PZq5ETfydV", tags: { who: ["couple"], want: ["food"], pace: ["slow"], budget: ["mid"], season: ["spring"], drive: ["under1"] } },
+      "french-lick": { name: "French Lick", drive: "1h 50m", photo: "french-lick.jpg", alt: "French Lick Springs Hotel in French Lick, Indiana", blurb: "Two grand resort hotels, mineral springs and half a million Christmas lights — Indiana's splurge weekend.", stay: "French Lick Springs Hotel", stayHref: "https://expedia.com/affiliate?siteid=1&landingPage=https%3A%2F%2Fwww.expedia.com%2FFrench-Lick-Hotels-French-Lick-Springs-Hotel.h36308.Hotel-Information&camref=1100l6A87P&creativeref=1100l68075&adref=PZv_H9ZKP5", tags: { who: ["couple"], want: ["food"], pace: ["slow"], budget: ["splurge"], season: ["winter"], drive: ["1to2"] } },
+      "goshen": { name: "Goshen", drive: "2h 37m", photo: "goshen-downtown.jpg", alt: "Downtown Goshen, Indiana", blurb: "Amish country cooking, a maple-city downtown and prices that leave room for seconds.", stay: "Comfort Inn Goshen", stayHref: "https://expedia.com/affiliate?siteid=1&landingPage=https%3A%2F%2Fwww.expedia.com%2FHotel.h4010964.Hotel-Information&camref=1100l6A87P&creativeref=1100l68075&adref=PZPxArc_v5", tags: { who: ["family", "couple"], want: ["food"], pace: ["slow"], budget: ["budget"], season: ["spring"], drive: ["far"] } },
+      "greencastle": { name: "Greencastle", drive: "49m", photo: "greencastle.jpg", alt: "Downtown Greencastle, Indiana", blurb: "A college town with covered bridges, quiet roads and DePauw's green campus — made for a slow reset.", stay: "Inn at DePauw", stayHref: "https://expedia.com/affiliate?siteid=1&landingPage=https%3A%2F%2Fwww.expedia.com%2FTerre-Haute-Hotels-Inn-At-DePauw.h28799569.Hotel-Information&camref=1100l6A87P&creativeref=1100l68075&adref=PZpPq7nPi5", tags: { who: ["solo", "couple"], want: ["outdoors"], pace: ["slow"], budget: ["mid"], season: ["fall"], drive: ["under1"] } },
+      "madison": { name: "Madison", drive: "1h 37m", photo: "madison.jpg", alt: "Historic downtown Madison, Indiana, on the Ohio River", blurb: "133 blocks of historic homes above the Ohio River — candlelight tours in December, river walks all year.", stay: "The Chandler Hotel", stayHref: "https://expedia.com/affiliate?siteid=1&landingPage=https%3A%2F%2Fwww.expedia.com%2FMadison-Hotels-The-Chandler-Hotel.h93082881.Hotel-Information&camref=1100l6A87P&creativeref=1100l68075&adref=PZkO7Q8kyi", tags: { who: ["couple"], want: ["history"], pace: ["slow"], budget: ["mid"], season: ["fall"], drive: ["1to2"] } },
+      "marengo": { name: "Marengo", drive: "2h 02m", photo: "marengo-cave-formations.jpg", alt: "Formations inside Marengo Cave in Marengo, Indiana", blurb: "Marengo Cave, Indiana Caverns and Patoka Lake — underground in the morning, on the water by afternoon.", stay: "Patoka 4 Seasons", stayHref: "https://expedia.com/affiliate?siteid=1&landingPage=https%3A%2F%2Fwww.expedia.com%2FEckerty-Hotels-Patoka-4-Seasons.h126864299.Hotel-Information&camref=1100l6A87P&creativeref=1100l68075&adref=PZrBgPj411", tags: { who: ["family"], want: ["outdoors"], pace: ["packed"], budget: ["budget"], season: ["summer"], drive: ["1to2"] } },
+      "metamora": { name: "Metamora", drive: "1h 07m", photo: "metamora.jpg", alt: "The canal and grist mill in Metamora, Indiana", blurb: "A canal town the highway passed by: a working grist mill, a covered aqueduct and shops along the water.", stay: "Quality Inn I-74 Batesville", stayHref: "https://expedia.com/affiliate?siteid=1&landingPage=https%3A%2F%2Fwww.expedia.com%2FHotel.h9821.Hotel-Information&camref=1100l6A87P&creativeref=1100l68075&adref=PZbUSIJSPi", tags: { who: ["couple"], want: ["history"], pace: ["slow"], budget: ["budget"], season: ["fall"], drive: ["1to2"] } },
+      "muncie": { name: "Muncie", drive: "1h 04m", photo: "muncie.jpg", alt: "Downtown Muncie, Indiana", blurb: "Ball State energy, Minnetrista's gardens and a children's museum — an easy family weekend an hour out.", stay: "Courtyard Muncie at Horizon Convention Center", stayHref: "https://expedia.com/affiliate?siteid=1&landingPage=https%3A%2F%2Fwww.expedia.com%2FMuncie-Hotels-Courtyard-Muncie-At-Horizon-Convention-Center.h12755848.Hotel-Information&camref=1100l6A87P&creativeref=1100l68075&adref=PZUL9HaIG3", tags: { who: ["family"], want: ["art"], pace: ["packed"], budget: ["mid"], season: ["spring"], drive: ["1to2"] } },
+      "nashville": { name: "Nashville", drive: "56m", photo: "nashville.jpg", alt: "Corner of Main Street in downtown Nashville, Indiana", blurb: "Galleries, fudge shops and Brown County hills — Indiana's art town, under an hour from Indianapolis.", stay: "Brown County Inn", stayHref: "https://expedia.com/affiliate?siteid=1&landingPage=https%3A%2F%2Fwww.expedia.com%2FColumbus-Hotels-Brown-County-Inn.h11776065.Hotel-Information&camref=1100l6A87P&creativeref=1100l68075&adref=PZSSkC0KEe", tags: { who: ["couple", "friends"], want: ["art"], pace: ["slow"], budget: ["splurge"], season: ["fall"], drive: ["under1"] } },
+      "new-harmony": { name: "New Harmony", drive: "2h 35m", photo: "new-harmony.jpg", alt: "The Atheneum in New Harmony, Indiana", blurb: "A utopian village on the Wabash River — labyrinths, gardens and the quietest main street in Indiana.", stay: "New Harmony Inn Resort & Conference Center", stayHref: "https://expedia.com/affiliate?siteid=1&landingPage=https%3A%2F%2Fwww.expedia.com%2FEvansville-Hotels-New-Harmony-Inn-Resort-And-Conference-Center.h1403845.Hotel-Information&camref=1100l6A87P&creativeref=1100l68075&adref=PZ_ifiYcHE", tags: { who: ["couple", "solo"], want: ["history"], pace: ["slow"], budget: ["mid"], season: ["spring"], drive: ["far"] } },
+      "peru": { name: "Peru", drive: "1h 21m", photo: "peru.jpg", alt: "Downtown Peru, Indiana", blurb: "Circus winter quarters, the Cole Porter story and a riverwalk — a small town with a big-top past.", stay: "Best Western Circus City Inn", stayHref: "https://expedia.com/affiliate?siteid=1&landingPage=https%3A%2F%2Fwww.expedia.com%2FHotel.h125935.Hotel-Information&camref=1100l6A87P&creativeref=1100l68075&adref=PZ3i84SnqP", tags: { who: ["family"], want: ["history"], pace: ["packed"], budget: ["mid"], season: ["summer"], drive: ["1to2"] } },
+      "richmond": { name: "Richmond", drive: "1h 13m", photo: "richmond.jpg", alt: "Downtown Richmond, Indiana", blurb: "Old National Road history, the rose garden and antique shops along the state line.", stay: "Baymont by Wyndham Richmond I-70", stayHref: "https://expedia.com/affiliate?siteid=1&landingPage=https%3A%2F%2Fwww.expedia.com%2FRichmond-Hotels-Comfort-Inn-Richmond-I-70.h4345.Hotel-Information&camref=1100l6A87P&creativeref=1100l68075&adref=PZhHeGZ87b", tags: { who: ["couple"], want: ["history"], pace: ["slow"], budget: ["budget"], season: ["spring"], drive: ["1to2"] } },
+      "santa-claus": { name: "Santa Claus", drive: "2h 23m", photo: "santa-claus-statue.jpg", alt: "The Santa Claus statue in Santa Claus, Indiana", blurb: "A town actually named Santa Claus — Christmas all year, and Holiday World all summer.", stay: "Santa's Lodge", stayHref: "https://expedia.com/affiliate?siteid=1&landingPage=https%3A%2F%2Fwww.expedia.com%2FSanta-Claus-Hotels-Santas-Lodge.h12723915.Hotel-Information&camref=1100l6A87P&creativeref=1100l68075&adref=PZzPYt5FmF", tags: { who: ["family"], want: ["art"], pace: ["packed"], budget: ["mid"], season: ["winter"], drive: ["far"] } },
+      "shipshewana": { name: "Shipshewana", drive: "2h 46m", photo: "shipshewana.jpg", alt: "Downtown Shipshewana, Indiana, in Amish country", blurb: "Amish country: the Midwest's big flea market, family-style restaurants and two million Christmas lights.", stay: "Blue Gate Garden Inn", stayHref: "https://expedia.com/affiliate?siteid=1&landingPage=https%3A%2F%2Fwww.expedia.com%2FShipshewana-Hotels-Blue-Gate-Garden-Inn.h11803570.Hotel-Information&camref=1100l6A87P&creativeref=1100l68075&adref=PZyAGKYl8s", tags: { who: ["family"], want: ["food"], pace: ["slow"], budget: ["splurge"], season: ["winter"], drive: ["far"] } },
+      "valparaiso": { name: "Valparaiso", drive: "2h 21m", photo: "valparaiso-lincolnway.jpg", alt: "Lincolnway in downtown Valparaiso, Indiana", blurb: "A lively downtown of restaurants and breweries, with the Indiana Dunes a short drive north.", stay: "Best Western University Inn at Valparaiso", stayHref: "https://expedia.com/affiliate?siteid=1&landingPage=https%3A%2F%2Fwww.expedia.com%2FValparaiso-Hotels-Best-Western-University-Inn-At-Valparaiso.h7441453.Hotel-Information&camref=1100l6A87P&creativeref=1100l68075&adref=PZtuFO89Fv", tags: { who: ["friends"], want: ["food"], pace: ["packed"], budget: ["mid"], season: ["summer"], drive: ["far"] } },
+      "wabash": { name: "Wabash", drive: "1h 31m", photo: "wabash.jpg", alt: "Downtown Wabash, Indiana", blurb: "The first electrically lit city in the world, with the Eagles Theatre still lighting up the weekend.", stay: "Hampton Inn Wabash", stayHref: "https://expedia.com/affiliate?siteid=1&landingPage=https%3A%2F%2Fwww.expedia.com%2FHampton-Inn-Wabash.h55228438.Hotel-Information&camref=1100l6A87P&creativeref=1100l68075&adref=PZHJLIExDk", tags: { who: ["couple"], want: ["food"], pace: ["slow"], budget: ["mid"], season: ["winter"], drive: ["1to2"] } },
+      "winona-lake": { name: "Winona Lake", drive: "2h 10m", photo: "winona-lake.jpg", alt: "Winona Lake, Indiana", blurb: "A village on the water: coffee by the lake, trails through the woods and nowhere you have to be.", stay: "Comfort Inn & Suites Warsaw", stayHref: "https://expedia.com/affiliate?siteid=1&landingPage=https%3A%2F%2Fwww.expedia.com%2FWarsaw-Hotels-Comfort-Inn-Suites.h116936.Hotel-Information&camref=1100l6A87P&creativeref=1100l68075&adref=PZ6hG6bfHH", tags: { who: ["couple", "solo"], want: ["outdoors"], pace: ["slow"], budget: ["budget"], season: ["summer"], drive: ["far"] } }
+    };
+    var ORDER = ["nashville","madison","french-lick","shipshewana","columbus","angola","santa-claus","new-harmony","corydon","metamora","wabash","winona-lake","marengo","peru","auburn","valparaiso","goshen","richmond","muncie","danville","greencastle"];
+    var WHY = {
+      who: { couple: "a weekend for two", family: "the whole family along", friends: "a trip with friends", solo: "a solo reset" },
+      want: { art: "art and shops", history: "history you can walk through", outdoors: "time outdoors", food: "great food and a good drink" },
+      pace: { slow: "a slow pace", packed: "a packed weekend" },
+      budget: { budget: "a stay under $100 a night", mid: "a $100–$150 stay", splurge: "a splurge" },
+      season: { winter: "winter lights", spring: "a spring trip", summer: "summer", fall: "fall color" },
+      drive: { under1: "under an hour from Indianapolis", "1to2": "one to two hours from Indianapolis", far: "anywhere in Indiana" }
+    };
+    var answers = {};
+    var step = 0;
+    var body = document.getElementById("quizbody");
+    var bar = document.getElementById("quizbar");
+    function scoreTown(t) {
+      var s = 0;
+      for (var k in WEIGHTS) {
+        if (t.tags[k] && t.tags[k].indexOf(answers[k]) !== -1) s += WEIGHTS[k];
+      }
+      return s;
+    }
+    function renderQuestion() {
+      var q = QUESTIONS[step];
+      bar.style.width = Math.round(step / QUESTIONS.length * 100) + "%";
+      var html = '<p class="quiz-step">Question ' + (step + 1) + ' of ' + QUESTIONS.length + '</p>';
+      html += '<p class="quiz-q">' + q.q + '</p><div class="quiz-opts">';
+      q.opts.forEach(function (o) {
+        html += '<button type="button" data-key="' + q.key + '" data-val="' + o[0] + '">' + o[1] + '</button>';
+      });
+      html += '</div>';
+      body.innerHTML = html;
+      body.querySelectorAll("button").forEach(function (b) {
+        b.addEventListener("click", function () {
+          answers[b.getAttribute("data-key")] = b.getAttribute("data-val");
+          step++;
+          if (step < QUESTIONS.length) renderQuestion(); else renderResult();
+        });
+      });
+    }
+    function renderResult() {
+      bar.style.width = "100%";
+      var ranked = ORDER.map(function (slug) {
+        return { slug: slug, town: TOWNS[slug], score: scoreTown(TOWNS[slug]) };
+      }).sort(function (a, b) { return b.score - a.score; });
+      var win = ranked[0], second = ranked[1];
+      var t = win.town;
+      var why = "You picked " + WHY.who[answers.who] + ", " + WHY.want[answers.want] + ", " + WHY.pace[answers.pace] + ", " + WHY.budget[answers.budget] + ", " + WHY.season[answers.season] + ", and " + WHY.drive[answers.drive] + ".";
+      var html = '<div class="quiz-result">';
+      html += '<p class="quiz-step">Your weekend is</p>';
+      html += '<img src="' + t.photo + '" alt="' + t.alt + '">';
+      html += '<h3>' + t.name + ', Indiana</h3>';
+      html += '<p>' + t.blurb + ' It is ' + t.drive + ' from Indianapolis.</p>';
+      html += '<p class="note">' + why + '</p>';
+      html += '<div class="quiz-actions">';
+      html += '<a class="btn light" href="' + win.slug + '.html?from=quiz">Read the ' + t.name + ' guide</a>';
+      html += '<a class="btn light" href="' + t.stayHref + '" target="_blank" rel="noopener sponsored">Where to stay: ' + t.stay + ' on Expedia</a>';
+      html += '</div>';
+      html += '<p class="note" style="margin-top:14px;">Runner-up: <a href="' + second.slug + '.html?from=quiz">' + second.town.name + '</a> (' + second.town.drive + ' from Indianapolis) — ' + second.town.blurb + '</p>';
+      html += '<button type="button" class="quiz-retake" id="quizretake">Take the quiz again</button>';
+      html += '</div>';
+      body.innerHTML = html;
+      document.getElementById("quizretake").addEventListener("click", function () {
+        answers = {}; step = 0; renderQuestion();
+      });
+      document.getElementById("quiz").scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+    renderQuestion();
+  </script>
+  <script>
+    (function () {
+      var btn = document.querySelector('.nav-toggle');
+      var header = document.querySelector('header.site');
+      if (!btn || !header) return;
+      btn.addEventListener('click', function () {
+        var open = header.classList.toggle('nav-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      header.querySelectorAll('nav.pages a').forEach(function (a) {
+        a.addEventListener('click', function () {
+          header.classList.remove('nav-open');
+          btn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

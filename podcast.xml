@@ -21,7 +21,19 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 10 Dec 2026 09:31:00 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:45:00 -0500</lastBuildDate>
+    <item>
+      <title>Fifty-Two Degrees Underground: Indiana's Winter Caves</title>
+      <description>Pax and Jordan on Indiana's three winter caves — Marengo's combo ticket, Squire Boone's waterfalls, and the Indiana Caverns boat ride, plus the three famous caves closed until spring.</description>
+      <itunes:keywords>Marengo, Mauckport, Corydon, French Lick, Paoli, Patoka Lake, Louisville, Bedford, Indiana</itunes:keywords>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 -0500</pubDate>
+      <guid>https://hoosier-small-town-weekends.vercel.app/episode-4-winter-caves.mp3</guid>
+      <enclosure url="https://hoosier-small-town-weekends.vercel.app/episode-4-winter-caves.mp3" length="15397660" type="audio/mpeg" />
+      <itunes:duration>10:42</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Angola: Forty-Two Miles an Hour Down Pokagon's Toboggan Run</title>
       <description>Pax and Jordan on a winter weekend in Angola, Indiana — the Pokagon toboggan run, downtown's Mound, Lake James, and where to stay and eat.</description>

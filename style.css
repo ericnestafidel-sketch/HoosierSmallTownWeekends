@@ -164,7 +164,7 @@ section.block > .sub { color: var(--muted); max-width: 64ch; margin-bottom: 14px
 .feature { background: linear-gradient(135deg, var(--navy), var(--navy2)); color: #f3efe3; border-radius: 14px; padding: 20px 22px; box-shadow: var(--shadow); margin: 0 0 20px; display: flex; gap: 18px; flex-wrap: wrap; align-items: center; justify-content: space-between; }
 
 /* ---------- seasonal banner (swapped fall -> winter Dec 15, 2026) ---------- */
-.season { border-radius: 14px; padding: 18px 22px; box-shadow: var(--shadow); margin: 0 0 20px; color: #fff7e8; background: linear-gradient(120deg, #8a3b12, #b4531f 55%, #c08a1e); }
+.season { border-radius: 14px; padding: 18px 22px; box-shadow: var(--shadow); margin: 0 0 20px; color: #fff7e8; background: linear-gradient(120deg, #152a44, #274b73 55%, #7d9bb8); }
 .season h2 { font-size: 1.35rem; font-weight: 900; margin-bottom: 4px; }
 .season p { color: #fdf3dd; max-width: 64ch; font-size: .96rem; }
 .season a { color: #ffe9a8; font-weight: 700; }

@@ -21,7 +21,19 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 14 Dec 2026 09:45:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:45:00 -0500</lastBuildDate>
+    <item>
+      <title>Nashville in the Quiet Season: Brown County Without the Crowds</title>
+      <description>Pax and Jordan on Nashville, Indiana in December — the artist colony, Brown County State Park's fire tower, the Bigfoot Center, fried biscuits, and checked stay prices for the Dec 19-20 weekend.</description>
+      <itunes:keywords>Nashville, Brown County, Story, Columbus, Spencer, Bloomington, Indianapolis, Indiana</itunes:keywords>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 -0500</pubDate>
+      <guid>https://hoosier-small-town-weekends.vercel.app/episode-5-nashville.mp3</guid>
+      <enclosure url="https://hoosier-small-town-weekends.vercel.app/episode-5-nashville.mp3" length="15307381" type="audio/mpeg" />
+      <itunes:duration>10:38</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>5</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Fifty-Two Degrees Underground: Indiana's Winter Caves</title>
       <description>Pax and Jordan on Indiana's three winter caves — Marengo's combo ticket, Squire Boone's waterfalls, and the Indiana Caverns boat ride, plus the three famous caves closed until spring.</description>

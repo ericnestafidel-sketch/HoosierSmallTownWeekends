@@ -21,7 +21,19 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 17 Dec 2026 09:45:00 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:00:00 -0500</lastBuildDate>
+    <item>
+      <title>Indiana Wineries and Distilleries for the Quiet Week</title>
+      <description>Pax and Jordan on Indiana wineries and distilleries for the Dec 26-27 weekend — Nashville and Brown County, Madison, French Lick, and Corydon, with verified tasting hours.</description>
+      <itunes:keywords>Nashville, Brown County, Madison, French Lick, Corydon, Indiana</itunes:keywords>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 -0500</pubDate>
+      <guid>https://hoosier-small-town-weekends.vercel.app/episode-6-wineries.mp3</guid>
+      <enclosure url="https://hoosier-small-town-weekends.vercel.app/episode-6-wineries.mp3" length="13672324" type="audio/mpeg" />
+      <itunes:duration>9:30</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>6</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Nashville in the Quiet Season: Brown County Without the Crowds</title>
       <description>Pax and Jordan on Nashville, Indiana in December — the artist colony, Brown County State Park's fire tower, the Bigfoot Center, fried biscuits, and checked stay prices for the Dec 19-20 weekend.</description>

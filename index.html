@@ -54,7 +54,7 @@
 
       <section class="block" id="this-weekend">
         <h2>This weekend: the quiet one after Christmas</h2>
-        <p class="sub">Saturday–Sunday, Dec 26–27. Three decided weekends — pick one, book the stay, go. Town Spotlight #3 is Nashville through Dec 29; Paoli Peaks' opening is still <a href="paoli-peaks.html">not confirmed</a>, so check before driving to ski.</p>
+        <p class="sub">Saturday–Sunday, Dec 26–27: three decided weekends — pick one, book the stay, and go. Nashville is Town Spotlight #3 through Dec 29. Planning to ski instead? <a href="paoli-peaks.html">Check Paoli Peaks before you drive</a> — its opening is not confirmed yet.</p>
         <div class="pickgrid">
           <a class="pickcard" href="indiana-wineries-distilleries.html">
             <img src="nashville.jpg" alt="Corner of Main Street in downtown Nashville, Indiana" loading="lazy" />
@@ -82,7 +82,7 @@
 
       <section class="block">
         <h2>All 38 weekend guides</h2>
-        <p class="sub">Every town with a full weekend: a place to stay, things worth doing, and the restaurants locals actually recommend. Search above, or browse the whole map.</p>
+        <p class="sub">Every town with a full weekend: a place to stay, things worth doing, and the restaurants locals actually recommend. Search above, or browse all 38 guides below, A to Z.</p>
         <div class="towngrid" id="hometiles"></div>
       </section>
 
@@ -205,14 +205,17 @@
     ];
     var TOWNS = ["nashville","madison","new-harmony","shipshewana","french-lick","corydon","marengo","santa-claus","winona-lake","wabash","richmond","muncie","peru","metamora","greencastle","auburn","danville","columbus","goshen","valparaiso","michigan-city","chesterton","rockville","paoli","crawfordsville","plymouth","monticello","culver","jasper","franklin","vincennes","spencer","knightstown","greensburg","new-albany","ferdinand","berne","angola"];
     var tiles = document.getElementById("hometiles");
-    TOWNS.forEach(function (id) {
-      var p = PAGES.filter(function (x) { return x.id === id; })[0];
-      if (!p) return;
+    TOWNS.map(function (id) {
+      return PAGES.filter(function (x) { return x.id === id; })[0];
+    }).filter(Boolean).sort(function (a, b) {
+      return a.label.localeCompare(b.label);
+    }).forEach(function (p) {
       var a = document.createElement("a");
       a.className = "towntile"; a.href = p.url;
       a.innerHTML = '<span class="t"></span><span class="d"></span>';
       a.querySelector(".t").textContent = p.label;
-      a.querySelector(".d").textContent = p.blurb.split(" — ")[1] || p.blurb;
+      var desc = p.blurb.split(" — ")[1] || p.blurb;
+      a.querySelector(".d").textContent = desc.charAt(0).toUpperCase() + desc.slice(1);
       tiles.appendChild(a);
     });
     function runSearch() {

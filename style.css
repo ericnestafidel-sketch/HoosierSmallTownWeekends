@@ -198,3 +198,28 @@ footer.site .wrap { display: flex; gap: 14px; flex-wrap: wrap; justify-content: 
   .quicklinks { gap: 6px; margin-bottom: 16px; }
   .quicklinks a { padding: 5px 10px; font-size: .84rem; }
 }
+
+/* ---------- front-page rehaul (Dec 22, 2026) ---------- */
+.hero-winter img { object-position: 50% 62%; }
+.hero-kicker { font-size: .78rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #e8b23a; margin-bottom: 6px; }
+.hero-ctas { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.btn.hero-ghost { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.55); color: #f6f2e6; }
+.pickgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin: 16px 0 8px; }
+.pickcard { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; text-decoration: none; color: var(--ink); display: flex; flex-direction: column; transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease; }
+.pickcard:hover { transform: translateY(-2px); box-shadow: var(--shadow); border-color: var(--red); }
+.pickcard img { display: block; width: 100%; height: 170px; object-fit: cover; }
+.pickbody { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 5px; font-size: .92rem; color: var(--muted); }
+.pickbody .eyebrow { font-size: .72rem; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: var(--red-ink); }
+.pickbody strong { font-family: "Fraunces", Georgia, serif; font-size: 1.18rem; color: var(--ink); }
+.picklink { font-weight: 800; color: var(--red-ink); margin-top: 4px; }
+.quiz-cta { margin-top: 28px; }
+.towngrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(205px, 1fr)); gap: 10px; margin: 16px 0 8px; }
+.towntile { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 13px 14px; text-decoration: none; color: var(--ink); display: block; transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease; }
+.towntile:hover { transform: translateY(-2px); box-shadow: var(--shadow); border-color: var(--red); }
+.towntile .t { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 1.05rem; display: block; margin-bottom: 3px; }
+.towntile .d { font-size: .83rem; color: var(--muted); display: block; }
+.plangrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; margin: 16px 0 8px; }
+.plangrid-2 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.plancard { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; text-decoration: none; color: var(--muted); font-size: .9rem; display: flex; flex-direction: column; gap: 4px; transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease; }
+.plancard:hover { transform: translateY(-2px); box-shadow: var(--shadow); border-color: var(--red); }
+.plancard strong { font-family: "Fraunces", Georgia, serif; font-size: 1.08rem; color: var(--navy); }

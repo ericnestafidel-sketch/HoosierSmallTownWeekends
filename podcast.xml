@@ -21,7 +21,19 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 21 Dec 2026 10:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Madison in the Quiet Week: Waterfalls, a Mansion, and the Ohio River</title>
+      <description>Pax and Jordan on Madison, Indiana for the Dec 26-27 quiet week — Clifty Falls in winter, the 1844 Lanier Mansion, 133 historic blocks, and where to stay and eat.</description>
+      <itunes:keywords>Madison, Clifty Falls, Lanier Mansion, Ohio River, Columbus, New Albany, Indianapolis, Indiana</itunes:keywords>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0500</pubDate>
+      <guid>https://hoosier-small-town-weekends.vercel.app/episode-7-madison.mp3</guid>
+      <enclosure url="https://hoosier-small-town-weekends.vercel.app/episode-7-madison.mp3" length="14687338" type="audio/mpeg" />
+      <itunes:duration>10:12</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>7</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Indiana Wineries and Distilleries for the Quiet Week</title>
       <description>Pax and Jordan on Indiana wineries and distilleries for the Dec 26-27 weekend — Nashville and Brown County, Madison, French Lick, and Corydon, with verified tasting hours.</description>

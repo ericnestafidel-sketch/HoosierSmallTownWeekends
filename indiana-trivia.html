@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Daily Indiana Small-Town Trivia | Hoosier Small-Town Weekends</title><meta name="description" content="One Indiana small-town trivia question every day. Guess, reveal, then plan the weekend."><meta property="og:image" content="https://hoosier-small-town-weekends.vercel.app/madison.jpg"><style>body{font-family:Georgia,serif;background:#f5f1e8;color:#152a44;margin:0;padding:24px}main{max-width:680px;margin:auto}h1{font-size:2.2rem}button{display:block;width:100%;text-align:left;margin:10px 0;padding:14px;font-size:1.05rem;background:#fff;border:2px solid #152a44;border-radius:12px;cursor:pointer}button.right{background:#dcefd8}button.wrong{background:#f6d8d2}.card{background:#fff;padding:24px;border-radius:16px;box-shadow:0 4px 20px #0002}a{color:#b23a26}</style></head><body><main><p><a href="index.html">Hoosier Small-Town Weekends</a></p><h1>Daily Indiana Trivia</h1><p id="date"></p><div class="card"><h2 id="q"></h2><div id="opts"></div><p id="result"></p><p id="link"></p></div><p>New question every day. Share your score, then pick a town.</p></main><script>
+const Q=[
+["Which Indiana town is Santa Claus's hometown?","Santa Claus",["Berne","Shipshewana","Nashville"],"santa-claus.html"],
+["Brown County State Park is Indiana's…?","Largest state park",["Oldest state park","Smallest state park","Only beach park"],"nashville.html"],
+["Madison sits on which river?","Ohio River",["Wabash River","White River","Kankakee River"],"madison.html"],
+["French Lick is famous for which resort feature?","Mineral springs",["Ski slopes","Ocean beach","Desert dunes"],"french-lick.html"],
+["Which town hosts the famous toboggan run at Pokagon State Park?","Angola",["Culver","Monticello","Auburn"],"angola.html"],
+["Columbus, Indiana is world-famous for…?","Modern architecture",["Covered bridges","Amish quilts","Auto racing"],"columbus.html"],
+["Shipshewana is in the heart of Indiana's…?","Amish Country",["Wine country","Dunes","Coal country"],"shipshewana.html"],
+["Marengo Cave stays about what temperature year-round?","52°F",["32°F","72°F","92°F"],"indiana-caves.html"],
+["Which town was Indiana's first state capital?","Corydon",["Vincennes","Madison","New Albany"],"corydon.html"],
+["Auburn is home to a museum celebrating…?","Classic cars",["Trains","Airplanes","Boats"],"auburn.html"],
+["Cataract Falls is near which small town?","Spencer",["Franklin","Berne","Goshen"],"spencer.html"],
+["West Baden's famous dome was once called…?","Eighth Wonder of the World",["Tallest dome in America","Glass palace","Crystal dome"],"french-lick.html"],
+["Which lake town is known for Lake Maxinkuckee?","Culver",["Angola","Monticello","Chesterton"],"culver.html"],
+["Metamora is famous for its…?","Canal and aqueduct",["Lighthouse","Ski hill","Casino"],"metamora.html"]];
+const d=new Date(),i=Math.floor(d/864e5)%Q.length,[q,a,wr,link]=Q[i];
+date.textContent=d.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'});
+document.getElementById('q').textContent=q;
+let opts=[a,...wr].sort(()=>0.5-Math.random());
+opts.forEach(o=>{let b=document.createElement('button');b.textContent=o;b.onclick=()=>{b.className=o===a?'right':'wrong';result.textContent=o===a?'Correct!':'Not quite — answer: '+a;document.getElementById('link').innerHTML='<a href="'+link+'">Plan a weekend there →</a>'};document.getElementById('opts').appendChild(b)});
+</script></body></html>

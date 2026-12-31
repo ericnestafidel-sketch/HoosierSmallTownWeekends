@@ -21,7 +21,19 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 28 Dec 2026 09:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Auburn in January: Three Car Museums, One Warm Weekend</title>
+      <description>Pax and Jordan on Auburn, Indiana for a January weekend — the Auburn Cord Duesenberg showroom, NATMUS and the Futurliner, the Early Ford V-8 Museum, and the $25 campus pass, with verified hours and prices.</description>
+      <itunes:keywords>Auburn, DeKalb County, Fort Wayne, Angola, Berne, Indiana</itunes:keywords>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 -0500</pubDate>
+      <guid>https://hoosier-small-town-weekends.vercel.app/episode-9-auburn.mp3</guid>
+      <enclosure url="https://hoosier-small-town-weekends.vercel.app/episode-9-auburn.mp3" length="17062182" type="audio/mpeg" />
+      <itunes:duration>11:51</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>9</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>First Day Hikes: Start 2027 on an Indiana Trail</title>
       <description>Pax and Jordan on Indiana's First Day Hikes for Friday, January 1, 2027 — Brown County, Clifty Falls luminaries, Pokagon lanterns, Rose Island, and 30+ parks with verified times.</description>
